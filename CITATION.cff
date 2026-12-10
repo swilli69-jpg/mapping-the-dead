@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Mapping the Dead: Basse-Geôle records, Paris, 1796–1802"
+authors:
+  - family-names: Williams
+    given-names: Stephanie
+    affiliation: "School of Information, Pratt Institute"
+doi: 10.5281/zenodo.24959472
+url: "https://doi.org/10.5281/zenodo.24959472"
+license: CC-BY-4.0
+version: v3
+date-released: 2026-12-09
+keywords:
+  - Paris
+  - morgue
+  - Basse-Geôle
+  - historical GIS
+  - Verniquet

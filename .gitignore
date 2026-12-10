@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# QGIS working and backup files
+*.qgs~
+*.qgz~
+*_working.qgz
+*_test.qgz
+derived_layers.gpkg
+*.gpkg-wal
+*.gpkg-shm
+*.aux.xml
+
+# Verniquet sheets (CC BY-NC-SA 3.0, not redistributed)
+Sheet */
+*_modified.tif
+*_modified*.vrt
+
+# Deposit zip (on Zenodo)
+*.zip

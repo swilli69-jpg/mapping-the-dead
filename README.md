@@ -19,7 +19,7 @@ Repository contents
 ```
 data/         records, places, residences, codebook, vocabularies and georeferencing (CSV, UTF-8)
 GIS/          QGIS project, GeoPackage (records, places, residences, checkpoints) and control points
-sql/          the SQL behind the project's virtual layers
+SRC/          the SQL behind the project's virtual layers
 maps/         Maps 1–3 (PDF, PNG)
 provenance/   OpenRefine histories, superseded output, checkpoint and residence coordinate files
 docs/         data management plan and methodology & analysis write-up (PDF)

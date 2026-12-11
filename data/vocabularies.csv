@@ -1,0 +1,8 @@
+Sex,Manner of death,Mechanism,Cause basis,Age approx.?,Geocode confidence,Completeness,Missing-value codes,Identification status,Source type,Source register
+M,Accident,Drowning,Stated,Y,Exact (historical address),Complete,Not stated,Identified,Cobb only,Year IX register (Geneanet 888484)
+F,Suicide,Fall,Inferred,N,Street-level,Partial,Illegible,Unidentified,Register,Year V–VIII PVs (Geneanet 34745)
+Unknown,Homicide,Building collapse,To verify,,Area / landmark,,Not yet transcribed,Tentative,Cobb + Register,D4 U1/8 (Geneanet 1869079)
+,Undetermined,Other,,,Commune only,,,,,D4 U1/7 État (Year IV)
+,Not stated,Not stated,,,Not geocoded,,,,,None (Cobb only)
+,Illegible,Illegible,,,,,,,,
+,Not yet transcribed,Not yet transcribed,,,,,,,,

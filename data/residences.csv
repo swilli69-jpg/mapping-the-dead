@@ -1,0 +1,22 @@
+record_id,street,confidence,notes,res_lat,res_lon
+BG-002,rue des Prêtres-Saint-Germain-l'Auxerrois n. 5,Street-level,,48.859299,2.341071
+BG-041,rue Bailleul,Street-level,,48.860974,2.341836
+BG-177,rue de Passy,Street-level,,48.857832,2.27847
+BG-178,rue de la Femme sans Tete,Street-level,,48.852441,2.354856
+BG-179,"rue Saint Martin, pres celle aux Ours",Street-level,Placed at intersection of streets,48.863058,2.352414
+BG-180,rue Therese,Street-level,,48.866629,2.334973
+BG-182,rue des Petits-Augustins,Street-level,,48.856733,2.334792
+BG-184,rue Gaillon,Street-level,,48.868022,2.333966
+BG-185,rue Saint Dominique au Gros-Caillou,Street-level,,48.859293,2.305232
+BG-187,rue de Seine,Street-level,,48.855333,2.336826
+BG-188,rue du Four,Street-level,,48.85265,2.333315
+BG-189,rue Saint-André-des-Arts,Street-level,,48.853251,2.343306
+BG-190,rue Saint Honore,Street-level,,48.861552,2.341129
+BG-191,rue Montmartre,Street-level,,48.869713,2.342434
+BG-192,place Vendome,Area / landmark,,48.867102,2.328994
+BG-005,rue Chartriere,Street-level,"Midpoint of rue Chartière; Panthéon section given in the address.",48.848266,2.34619
+BG-008,rue Notre-Dame-des-Victoires,Street-level,"Revolutionary name of rue Notre-Dame-des-Victoires; no division, midpoint.",48.86712,2.34134
+BG-181,rue Saint Jacques la Boucherie,Street-level,"Street demolished for rue de Rivoli; placed at the Arcis (east) end, by the Saint-Jacques church.",48.857722,2.348353
+BG-186,rue Charlot,Street-level,"Temple section: northern part, between rue de Bretagne and the boulevard.",48.862292,2.361923
+BG-194,rue Montmartre,Street-level,Mail section: middle section leading to rue du Mail,48.867331,2.343947
+BG-183,rue Saint Dominique,Street-level,"No division; midpoint of the faubourg Saint-Germain stretch of rue Saint-Dominique, near the Hotel de Roquelaure (this stretch is now under the boulevard Saint Germain).",48.85511,2.328283

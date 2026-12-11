@@ -1,0 +1,193 @@
+ID,Native of (origin),Origin - department,Origin - place,Marital status (as recorded),Marital status (normalized),Residence – division / section,Residence division uncertain?,Residence – arrondissement / mairie,Residence – commune,Issuing commissaire / division,Deposit ordered by,Signatory,Completeness,Completeness detail
+BG-001,"Paris, Seine",Seine,Paris,Not stated,Not stated,,,,,,,,Complete,from Cobb
+BG-002,"Paris, Seine",Seine,Paris,,,Muséum,,,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])",,"Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-003,,,,Divorced,Divorced,,,,,,,,Complete,from Cobb
+BG-004,"Saint-Gorgon, près Pontarlier, Doubs",Doubs,Saint-Gorgon,Marié (separated; 'sa veuve'),Separated,,,,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-005,"Beauficel, Manche",Manche,Beauficel,Not stated,Not stated,,,,,Pantheon Section,,,Complete,from Cobb
+BG-006,Montataire,,Montataire,Married,Married,,,,Mont-l'Évêque,,,,Complete,from Cobb
+BG-007,"Viroflay, Seine-et-Oise",Seine-et-Oise,Viroflay,,,,,,Viroflay,"Juge de paix, Division du Muséum (Jean Lesèvre [?])",deposit by ordonnance of the commissaire de police of the Arcis division,"Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-008,"Soëme-la-Grange near Verdun, Meuse",Meuse,Soëme-la-Grange near Verdun,Not stated,Not stated,,,,,,,,Complete,from Cobb
+BG-009,,,,,,,,,,,,,Complete,from Cobb
+BG-010,,,,,,,,,,,,,Partial,2 pp.
+BG-011,"Paris, Seine",Seine,Paris,,,,,,Montreuil-sous-Bois,"Juge de paix, Division du Muséum (Jean Lesèvre [?])",deposit ordered by the juge de paix of the Quinze-Vingts division,"Bernage (François Philippe), secrétaire greffier",Complete,4 pp.
+BG-012,,,,,,,,,,,,,Complete,from Cobb
+BG-013,Somme,,Somme,,,,,,,,,,Complete,from Cobb
+BG-014,,,,,,,,,,,,,Complete,from Cobb
+BG-015,,,,,,,,,,,,,Complete,from Cobb
+BG-016,"Paris, Seine",Seine,Paris,,,Brutus,,3e,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])","deposit by ordonnance of Citizen Bouillet, maréchal des logis of the gendarmerie at Neuilly-sur-Seine","Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-017,"Paris, Seine",Seine,Paris,,,,,,Paris,,,,Complete,from Cobb
+BG-018,"Paris, Seine",Seine,Paris,Unmarried [?],Single,Panthéon,,12e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,4 pp.
+BG-019,"La Brosse, Seine-et-Oise",Seine-et-Oise,La Brosse,,,,,,,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,1 p.
+BG-020,"Budling, canton d'Inglange, Moselle",Moselle,Budling,Non marié,Single,Pont-Neuf,,11e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-021,"Soisy-sous-Étiolles, Seine-et-Oise",Seine-et-Oise,Soisy-sous-Étiolles,,,,,,Viry,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-022,,,,Célibataire,Single,,,,,,,,Complete,from Cobb
+BG-023,"Bonnet-le-Louvet [?], Seine-Inférieure",Seine-Inférieure,Bonnet-le-Louvet [?],,,,,,Rouen,,,,Complete,from Cobb
+BG-024,"Paris, Seine",Seine,Paris,,,Gravilliers,,,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-025,"Sèvres [?], Seine-et-Oise",Seine-et-Oise,Sèvres [?],,,,,,Sèvres [?],"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-026,"Paris, Seine",Seine,Paris,,,Cité,,9e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Partial,3 pp.
+BG-027,"Mézière, Haute-Marne",Haute-Marne,Mézière,,,Gardes Françaises,,4e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,4 pp.
+BG-028,"Fresbourg [?] près Valenciennes, Nord",Nord,Fresbourg [?] près Valenciennes,,,Butte des Moulins,,2e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-029,"Paris, Seine",Seine,Paris,,,Réunion,,7e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-030,"Paris, Seine",Seine,Paris,Divorced (from Lister),Divorced,Ouest,,10e,Paris,"Division du Muséum, 4e arr.",,"Duchesne [?], secrétaire [?], in the commissaire's absence",Complete,2 pp.
+BG-031,"Frenoy le Grand [Fresnoy-le-Grand?], Aisne",Aisne,Frenoy le Grand [Fresnoy-le-Grand?],,,,,,Morsang-sur-Seine,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-032,"Caen, Calvados",Calvados,Caen,,,Bon Conseil,,5e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-033,"Paris, Seine",Seine,Paris,,,Lombards,,6e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-034,"Sacy [?], Calvados",Calvados,Sacy [?],[Married] – inferred from 'V[euv]e Debaize' in the margin,Married,Cité,,9e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-035,"Consflandé [Conflandey?], Haute-Saône",Haute-Saône,Consflandé [Conflandey?],,,Butte des Moulins,,2e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-036,"Paris, Seine",Seine,Paris,Marié,Married,Tuileries,,1er,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-037,"Paris, Seine",Seine,Paris,Married (femme de Claude Rameaux [?]),Married,Arsenal,,9e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-038,"Navarre, Seine-Inférieure",Seine-Inférieure,Navarre,Fille majeure,Single,Thermes,,11e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-039,"Paris, Seine",Seine,Paris,,,,,,Bicêtre,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-040,"La Neuville-en-Tourne-à-Fuy, Ardennes",Ardennes,La Neuville-en-Tourne-à-Fuy,,,Butte des Moulins,,2e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-041,"Paris, Seine",Seine,Paris,,,Gardes Françaises,,4e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-042,"Marliac [?], commune de Drugeac [?], Cantal",Cantal,Marliac [?],,,,,,Vitry-sur-Seine,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-043,"Caen, Calvados",Calvados,Caen,,,Théâtre Français,,11e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-044,"Mirepoix, Ariège",Ariège,Mirepoix,Célibataire,Single,Faubourg Montmartre,,3e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-045,"Saint-Martin-de-Fresne, Ain",Ain,Saint-Martin-de-Fresne,Marié,Married,Gravilliers,,6e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-046,"Auxerre, Yonne",Yonne,Auxerre,Fille majeure,Single,Le Pelletier,,2e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-047,"Cussy, canton d'Autun [?], Yonne",Yonne,Cussy,Veuve (of Rouilly),Widowed,Thermes,,11e,Paris,"Division du Muséum, 4e arr.",,"Desraine [?], greffier de police, in the absence of the commissaire",Complete,2 pp.
+BG-048,"Rheims, Marne",Marne,Rheims,,,Unité,,10e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,4 pp.
+BG-049,"Paris, Seine",Seine,Paris,,,Droits de l'Homme,,7e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-050,"Metz, Moselle",Moselle,Metz,,,Arcis,,7e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-051,"Paris, Seine",Seine,Paris,Célibataire,Single,Luxembourg,,11e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-052,"Dijon, Côte-d'Or",Côte-d'Or,Dijon,Fille majeure,Single,Gardes Françaises,,4e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-053,"Porceau [?], Orne",Orne,Porceau [?],,,,,,Auteuil,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-054,"La Lobbe, canton de Rethel, Ardennes",Ardennes,La Lobbe,,,Réunion,,7e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-055,"Paris, Seine",Seine,Paris,,,Invalides,,10e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-056,"Saint-Nicolas-de-Véroce, Mont-Blanc",Mont-Blanc,Saint-Nicolas-de-Véroce,Marié,Married,Muséum,,4e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-057,"Paris, Seine",Seine,Paris,Fille mineure,Single,Bondi,,5e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-058,"Paris, Seine",Seine,Paris,Fille mineure,Single,Ouest,,10e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-059,"Saint-Germain-en-Laye, Seine-et-Oise",Seine-et-Oise,Saint-Germain-en-Laye,Marié,Married,Butte des Moulins,,2e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-060,"Auvers [?], Seine-et-Oise",Seine-et-Oise,Auvers [?],Marié (sans enfant),Married,Fontaine de Grenelle,,10e,Paris,"Division du Muséum, 4e arr.",,,Partial,3 pp.; signature page not seen
+BG-061,"Avesne [?], Oise",Oise,Avesne [?],Non marié,Single,,,,Chaillot,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-062,"Paris, Seine",Seine,Paris,Fille mineure,Single,Gravilliers,,6e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-064,"Dijon, Côte-d'Or",Côte-d'Or,Dijon,Fille majeure,Single,Théâtre Français,,11e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-065,"Sauge [?], près Saint-Flour, Cantal",Cantal,Sauge [?],Veuf,Widowed,Gravilliers,,6e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-066,"Tours, Indre-et-Loire",Indre-et-Loire,Tours,,,Fidélité,,9e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-067,"Paris, Seine",Seine,Paris,Mariée (wife of Jean Seugner),Married,Contrat Social,,4e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-068,"Belleville, Seine",Seine,Belleville,,,Invalides,,10e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-069,"Paris, Seine",Seine,Paris,Fille majeure,Single,Bonne Nouvelle,,5e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-070,"Paris, Seine",Seine,Paris,Fille majeure,Single,Pont-Neuf,,11e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-071,"Odense, Denmark",Denmark,Odense,Marié,Married,Pont-Neuf,,11e,Paris,"Division du Muséum, 4e arr. (bureau séant à la Samaritaine)",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-072,"Conalcamps [?], près Amiens, Somme",Somme,Conalcamps [?],Marié,Married,Amis de la Patrie,,6e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-073,"Passy, près Paris, Seine",Seine,Passy,Demoiselle (unmarried),Single,Champs Élysées,,1er,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-074,"Nourard [?], près Clermont, Somme ",Cantal,Saint-Urcize,Marié (un enfant),Married,Halle au Blé,,4e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-075,,Somme ,Nourard [?],,,Lombards,,6e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-076,"Paris, Seine",Seine,Paris,Fille majeure,Single,Amis de la Patrie,,6e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-077,"Montereau, Yonne ",Yonne ,Montereau,Marié (deux enfants),Married,Jardin des Plantes,,12e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-078,"Paris, Seine",Seine,Paris,Non marié,Single,Droits de l'Homme,,8e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-079,"Saint-Flour, Cantal",Cantal,Saint-Flour,Marié (un enfant),Married,Muséum,,4e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-080,"Versailles, Seine-et-Oise",Seine-et-Oise,Versailles,Non marié,Single,Observatoire,,12e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-081,"Gennevilliers, Seine",Seine,Gennevilliers,Marié [implied] (père de trois enfants),Married,,,,Gennevilliers,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-082,"Blumeret [?], Haute-Marne",Haute-Marne,Blumeret [?],Sans enfants,Not stated,Luxembourg,,11e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-083,"Sailly-le-Sec, Somme",Somme,Sailly-le-Sec,Veuf (sans enfants),Widowed,Temple,,6e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-084,"Paris, Seine",Seine,Paris,Veuve (of Jean Pierre Potel); mère d'un seul enfant,Widowed,Cité,,9e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-085,"Chaillot, Seine",Seine,Chaillot,Marié (deux enfants),Married,Champs Élysées,,1er,Chaillot,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-086,"La Gietta [?], Mont-Blanc",Mont-Blanc,La Gietta [?],Marié (sans enfant),Married,Mail,,3e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-087,"Aubigny, Cher",Cher,Aubigny,Veuf,Widowed,Butte des Moulins,,2e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-088,"Pont-Audemer, Eure",Eure,Pont-Audemer,Marié (deux enfants),Married,Luxembourg,,11e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-089,"Paris, Seine",Seine,Paris,Marié (sans enfant),Married,Amis de la Patrie,,6e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-090,"Paris, Seine",Seine,Paris,,,,,,Versailles,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-091,"Boinville-le-Gaillard, Seine-et-Oise",Seine-et-Oise,Boinville-le-Gaillard,Célibataire,Single,Ouest,,10e,Paris,"Division du Muséum, 4e arr.",,"Dutertre [?], greffier, in the absence of the commissaire",Complete,3 pp.
+BG-092,"Genlis, Côte-d'Or",Côte-d'Or,Genlis,Fille majeure,Single,Bon Conseil,,5e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-093,"Orchies, Nord",Nord,Orchies,Divorcé (sans enfant),Divorced,Luxembourg,,11e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-094,"Delémont, Helvétie",Helvétie,Delémont,Marié (avec enfants),Married,Champs Élysées,,1er,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-095,"Mirecourt, Vosges",Vosges,Mirecourt,,,Halle au Blé,,4e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-096,"Paris, Seine",Seine,Paris,Célibataire,Single,Unité,,10e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-097,"Bitry [?], Oise",Oise,Bitry [?],Veuf (sans enfant),Widowed,Fontaine de Grenelle,,10e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-098,"Paris, Seine",Seine,Paris,,,Roule,,1er,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-099,"Lyon, Rhône",Rhône,Lyon,Marié (sans enfant),Married,Réunion,,6e,Paris,"Division du Muséum, 4e arr.",,"Desraine [?], greffier, in the absence of the commissaire",Complete,3 pp. + correction slip
+BG-100,"Paris, Seine",Seine,Paris,"Fille majeure, célibataire",Single,Arsenal,,9e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-101,"Nantes, Loire-Inférieure",Loire-Inférieure,Nantes,,,Invalides,,10e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-102,"La Brosse, Seine-et-Oise",Seine-et-Oise,La Brosse,,,,,,,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,1 p.
+BG-103,"Paris, Seine",Seine,Paris,Mariée (wife of Pierre Guillaume Tiercelin),Married,Luxembourg,,11e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,1 p.
+BG-104,"Nanterre, canton de Franciade, Seine",Seine,Nanterre,,,,,,Nanterre,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-105,"Miniac, près Ploërmel, Morbihan",Morbihan,Miniac,,,Gardes Françaises,,4e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-106,"Hach [?], pays conquis",pays conquis,Hach [?],Veuf et remarié (ayant des enfants),Married,Réunion,,6e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-107,"La Ferté-Gaucher, Seine-et-Marne",Seine-et-Marne,La Ferté-Gaucher,,,Arsenal,,9e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,1 p.
+BG-109,"Nanterre, Seine",Seine,Nanterre,,,Bon Conseil,,5e,Paris,"Division du Bon Conseil, 5e arr.",,"Guin [?], commissaire de police, Division du Bon Conseil",Complete,1 p.
+BG-110,"Dammarie [?], Eure-et-Loir",Eure-et-Loir,Dammarie [?],,,,,,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-111,,,,Marié (veuve Leballeur),Married,Roule,,1er,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,1 p.
+BG-112,"Paris, Seine",Seine,Paris,,,Muséum,,4e,Paris,"Juge de paix, Division du Muséum",,[Illegible] greffier par intérim,Complete,1 p.
+BG-113,,,,,,Marchés,,4e,Paris,"Juge de paix, Division des Marchés, 4e arr.",,"Herbault (Nicolas Alexandre), juge de paix",Complete,1 p.
+BG-114,,,,Mariée (wife of Antoine Allior [?]),Married,Marchés,,4e,Paris,"Juge de paix, Division des Marchés, 4e arr.",,"Herbault (Nicolas Alexandre), juge de paix",Complete,1 p.
+BG-115,,,,Fille majeure,Single,Gardes Françaises,,4e,Paris,"Juge de paix, Division des Gardes Françaises, 4e arr.",,"Goyenval [?], juge de paix",Complete,1 p.
+BG-116,,,,,,,,,,"Bureau central du canton de Paris, 3e Division (salubrité), 4e arr.","PV of the commissaire de police, Section du Muséum","Maisonneuve, commissaire du Bureau central",Complete,État entry
+BG-117,,,,,,,,,,"Bureau central du canton de Paris, 3e Division (salubrité), 4e arr.","PV of Citizen Lefebure, brigadier of the gendarmerie at Passy","Maisonneuve, commissaire du Bureau central",Complete,État entry
+BG-118,,,,,,Panthéon,,,Paris,"Bureau central du canton de Paris, 3e Division (salubrité), 4e arr.","ordonnance of the juge de paix, Section du Théâtre français","Maisonneuve, commissaire du Bureau central",Complete,État entry
+BG-119,,,,,,Panthéon,,,Paris,"Bureau central du canton de Paris, 3e Division (salubrité), 4e arr.",report of the juge de paix of the commune of Meudon,"Maisonneuve, commissaire du Bureau central",Complete,État entry
+BG-120,"Meaux, Seine-et-Marne",Seine-et-Marne,Meaux,,,Droits de l'Homme,,,Paris,"Bureau central du canton de Paris, 3e Division (salubrité), 4e arr.","ordonnance of the commissaire de police, Section des Champs Élysées","Maisonneuve, commissaire du Bureau central",Complete,État entry
+BG-121,"La Autri [?], Orne",Orne,La Autri [?],,,Poissonnière,,,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])",,"Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-122,"Montredon, Tarn",Tarn,Montredon,,,Butte des Moulins,,2e,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])",,"Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-123,"Paris, Seine",Seine,Paris,"Mariée (wife of Pierre Jean Baptiste Botté, cordonnier)",Married,Muséum,,4e,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])","deposit ordered by Couvreur, commissaire de police, Division du Muséum","Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-124,"Versailles, Seine-et-Oise",Seine-et-Oise,Versailles,Fils mineur,Single,,,,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])",,"Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-125,,,,,,,,,,"Juge de paix, Division du Muséum (Jean Lesèvre [?])",,"Bernage (François Philippe), secrétaire greffier",Partial,2 pp.; first page not seen
+BG-126,,,,"Marié (husband of Charlotte Françoise Bazin, ouvrière en linge)",Married,,,4e,Paris,"Juge de paix du canton de Passy (Pierre Vauthier [?], residing at Boulogne)",,"Chapelain, greffier",Complete,3 pp.
+BG-127,"Saint-Bris [?], Yonne",Yonne,Saint-Bris [?],Marié (husband of Marie Anne Talon [?]),Married,Droits de l'Homme,,7e,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])",deposit ordered by the juge de paix of the canton of Sèvres,"Bernage (François Philippe), secrétaire greffier",Complete,4 pp.
+BG-128,"Paris, Seine",Seine,Paris,Célibataire [implied; lived with his father],Single,Amis de la Patrie,,6e,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])",deposit ordered by the juge de paix of the Quinze-Vingts division,"Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-129,"Paris, Seine",Seine,Paris,,,Popincourt,,8e,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])",deposit ordered by the juge de paix of the Tuileries division,"Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-130,"Chaulnes [?], Somme",Somme,Chaulnes [?],Marié (husband of Marie Joseph Flouri [?]),Married,Muséum,,4e,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])",deposit ordered by the juge de paix of the canton of Passy,"Ango (Pierre Joseph), secrétaire greffier par intérim",Complete,3 pp.
+BG-131,"Versailles, Seine-et-Oise",Seine-et-Oise,Versailles,,,Unité,,10e,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])",deposit ordered by the juge de paix of the canton of Passy,"Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-132,"Rouen, Seine-Inférieure",Seine-Inférieure,Rouen,"Mariée (wife of Pierre Claude François Boulié, mercier patenté)",Married,Indivisibilité,,8e,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])",deposit ordered by the juge de paix of the Invalides division,"Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-133,"Rebais, Seine-et-Marne",Seine-et-Marne,Rebais,Marié,Married,Muséum,,4e,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])",deposit ordered by the commissaire de police of the Invalides division,"Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-134,,,,,,Ouest,,10e,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])",deposit ordered by the maréchal des logis of the 1st division of the gendarmerie nationale at Neuilly-sur-Seine,"Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-135,"Paris, Seine",Seine,Paris,,,Pont-Neuf,,11e,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])",deposit ordered by the juge de paix of the canton of Passy,"Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-136,"Paris, Seine",Seine,Paris,,,Jardin des Plantes,,12e,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])","deposit ordered by the juge de paix of the commune of Meudon, canton of Sèvres","Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-137,"Roye, Picardie",Picardie,Roye,"Mariée (wife of Pierre Carpentier, former goldsmith at Amiens)",Married,Temple,,6e,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])",deposit ordered by the juge de paix of the Fontaine de Grenelle division,"Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-138,"Paris, Seine",Seine,Paris,,,,,,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])",deposit ordered by the juge de paix of the Fontaine de Grenelle division,"Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-139,"Paris, Seine",Seine,Paris,,,Faubourg du Nord,,,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])",deposit on an extract of the PV of the juge de paix of the Unité division,"Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-140,,,,Veuve (of Jean Germain Garrot),Widowed,Temple,,6e,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])",deposit on the PV of the brigadier of the gendarmerie nationale stationed at Passy,"Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-141,"Beauvais, Oise",Oise,Beauvais,,,,,,Saint-Cloud,"Juge de paix, Division du Muséum (Jean Lesèvre [?])",deposit on an order signed by an assessor of the juge de paix of the canton of Boulogne,"Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-142,"Vendôme, Loir-et-Cher",Loir-et-Cher,Vendôme,"Mariée (wife of François Germain, menuisier)",Married,Observatoire,,12e,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])","deposit ordered by Couvreur, commissaire de police, Division du Muséum","Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-143,,,,,,,,,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])",deposit ordered by the juge de paix of the Champs Élysées division,"Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-144,"Paris, Seine",Seine,Paris,Célibataire,Single,Faubourg du Nord,,5e,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])",deposit ordered by the commissaire de police of the Muséum division,"Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-145,"Buey [?], Mont-Blanc",Mont-Blanc,Buey [?],,,Bon Conseil,,5e,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])",deposit ordered by the juge de paix of the canton of Sèvres,"Ango (Pierre Joseph), secrétaire greffier par intérim",Complete,3 pp.
+BG-146,"Savrieux [?], canton de Bréval, Seine-et-Oise",Seine-et-Oise,Savrieux [?],,,Unité,,10e,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])",deposit ordered by the juge de paix of the Invalides division,"Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-147,"Abbeville, Somme",Somme,Abbeville,,,Bon Conseil,,5e,Paris,"Commissaire de police, Division du Muséum (stamp 'Division du Muséum – Commissaire de police')",,"Couvreur (Noël François), commissaire de police",Complete,1 p.
+BG-148,,,,"Marié (husband of Marie Tounisson [?], now his widow)",Married,Panthéon,,12e,Paris,"Juge de paix, Division des Tuileries (Nicolas Richard Reynault [?])",,"Reynault [?] (Nicolas Richard), juge de paix",Complete,1 p.
+BG-149,"Paris, Seine",Seine,Paris,Marié (husband of Marie Jeanne Dumont),Married,Indivisibilité,,8e,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])",deposit ordered by the juge de paix of the Roule division,"Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-150,"Villaine [?], chef-lieu de canton, Côte-d'Or",Côte-d'Or,Villaine [?],,,Cité,,9e,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])",deposit ordered by the juge de paix of the Invalides division,"Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-151,"Saint-Véry [?], Creuse",Creuse,Saint-Véry [?],,,Lombards,,6e,Paris,"Commissaire de police, Division du Muséum (stamp)",,"Couvreur (Noël François), commissaire de police",Complete,1 p.
+BG-152,"Paris, Seine",Seine,Paris,,,Lombards,,6e,Paris,"Commissaire de police, Division du Muséum (stamp)",deposit by ordonnance of the juge de paix of the Champs Élysées division,"Couvreur (Noël François), commissaire de police",Complete,1 p.
+BG-153,"Paris, Seine",Seine,Paris,,,Roule,,1er,Paris,"Commissaire de police, Division du Muséum (stamp)",,"Couvreur (Noël François), commissaire de police",Complete,1 p.
+BG-154,,,,,,Homme Armé,,7e,Paris,"Commissaire de police, Division du Muséum",,"Couvreur (Noël François), commissaire de police",Complete,1 p.
+BG-155,,,,,,,,,Paris,"Commissaire de police, Division de la Fidélité (Bureau de Salubrité et Voie Publique form)","juge de paix, Division de la Fidélité","Taine [?], commissaire de police; Wisnick [?], juge de paix",Complete,2 pp.
+BG-156,"Bièvre [?], Ardennes",Ardennes,Bièvre [?],Marié (husband of Catherine Gossin),Married,,,,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])","deposit on an order of Citizen Michon, maréchal des logis of the gendarmerie","Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-157,"Paris, Seine",Seine,Paris,"Divorcée (former wife of Simon Simon, graveur)",Divorced,Panthéon,,12e,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])","deposit by ordonnance of Citizen Michon, maréchal des logis of the gendarmerie nationale residing at Passy","Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-158,"Paris, Seine",Seine,Paris,,,Faubourg du Nord,,5e,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])",deposit by ordonnance of the juge de paix of the canton of Passy,"Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-159,"Paris, Seine",Seine,Paris,Veuf (of Anne Bourdillac [?]),Widowed,,,,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])",deposit on an order of the juge de paix of the Invalides division,"Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-160,"Tours, Indre-et-Loire",Indre-et-Loire,Tours,,,Fontaine de Grenelle,,10e,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])",deposit on an order of the juge de paix of the Invalides division,"Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-161,"Paris, Seine",Seine,Paris,Veuve (of Hallé),Widowed,,,,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])",deposit on an order of the juge de paix of the Fontaine de Grenelle division,"Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-162,"Paris, Seine",Seine,Paris,,,Cité,,9e,Paris,"Juge de paix, Division du Muséum (Jean Lesèvre [?])",deposit on an order of the juge de paix of the Fontaine de Grenelle division,"Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-163,"Aubervilliers, Seine",Seine,Aubervilliers,"Veuve (of André Royer, jardinier at Franciade)",Widowed,,,,Franciade (Saint-Denis),"Juge de paix, Division du Muséum (Jean Lesèvre [?])","deposit by ordonnance of Citizen Hamel, lieutenant of the gendarmerie nationale at Passy","Bernage (François Philippe), secrétaire greffier",Complete,3 pp.
+BG-164,"Venisy [Venizy], Yonne",Yonne,Venisy [Venizy],,,Cité,,,Paris,,,,Complete,from Cobb
+BG-165,Rocroy,,Rocroy,,,,,,Paris,,,,Complete,from Cobb
+BG-166,Laval,,Laval,,,,,,Paris,,,,Complete,from Cobb
+BG-167,"Fribourg-en-Briscorr [sic], Allemagne",Allemagne,Fribourg-en-Briscorr [sic],,,,,,Paris,,,,Complete,from Cobb
+BG-168,"Bruxelles, Dyle",Dyle,Bruxelles,,,Réunion,,,Paris,,,,Complete,from Cobb
+BG-169,Londres,,Londres,,,Fontaine de Grenelle,,,Paris,,,,Complete,from Cobb
+BG-170,Alfort-Charenton,,Alfort-Charenton,Mariée (wife of Philippe Hudde),Married,Ouest,,,Paris,,,,Complete,from Cobb
+BG-171,,,,,,,,,,,,,Complete,from Cobb
+BG-172,"Beaugency, Loir-et-Cher",Loir-et-Cher,Beaugency,,,,,,Paris,,,,Complete,from Cobb
+BG-173,"Paris, Seine",Seine,Paris,,,,,,Clignancourt,,,,Complete,from Cobb
+BG-174,"Paris, Seine",Seine,Paris,,,,,,Paris,,,,Complete,from Cobb
+BG-175,"Champaigne, Cantal",Cantal,Champaigne,,,Thermes,,,Paris,,,,Complete,from Cobb
+BG-176,,,,,,,,,Paris,,,,Complete,from Cobb
+BG-177,"Mande [?] en Brie, Seine-et-Marne",Seine-et-Marne,Mande [?] en Brie,Célibataire,Single,,,,Passy,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-178,"Fougerolles, Mayenne",Mayenne,Fougerolles,Veuf sans enfants,Widowed,Fraternité (Île),,9e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,3 pp.
+BG-179,"Arras, Pas-de-Calais",Pas-de-Calais,Arras,Célibataire,Single,Amis de la Patrie,,6e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-180,"Paris, Seine",Seine,Paris,,,Butte des Moulins,,2e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-181,"Paris, Seine",Seine,Paris,Fille majeure (unmarried),Single,Arcis,,7e,Paris,"Division du Muséum, 4e arr.",,,Partial,2 pp.; final page missing from the file
+BG-182,"Versailles, Seine-et-Oise",Seine-et-Oise,Versailles,Célibataire,Single,Unité,,10e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-183,"Paris, Seine",Seine,Paris,"Marié, ayant un enfant",Married,,,,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-184,"Damar[tin] [?], Seine-et-Marne",Seine-et-Marne,Damar[tin] [?],Fille majeure (unmarried),Single,Le Pelletier,,2e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-185,Chaillot près Paris,,Chaillot près Paris,"Marié, ayant quatre enfants",Married,,,10e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-186,"Franciade [Saint-Denis], Seine",Seine,Franciade [Saint-Denis],,,Temple,,6e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-187,"Paris, Seine",Seine,Paris,"Marié, ayant deux enfants",Married,Unité,,10e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-188,"Coiffy-le-Bas [?], Marne [sic; Coiffy-le-Bas is in Haute-Marne]",Marne [sic; Coiffy-le-Bas is in Haute-Marne],Coiffy-le-Bas [?],,,Unité,,,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-189,"Versailles, Seine-et-Oise",Seine-et-Oise,Versailles,Célibataire,Single,Thermes,,11e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-190,"Osnabrück, Westphalia",Westphalia,Osnabrück,"Marié, ayant des enfants",Married,Gardes Françaises,,4e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-191,"Toul, Meurthe",Meurthe,Toul,Célibataire,Single,Brutus,,3e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-192,"Fribourg, Switzerland",Switzerland,Fribourg,"Marié, sans enfants",Married,Place Vendôme,,1er,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-193,"Basse [?], Hanover",Hanover,Basse [?],"Marié, ayant des enfants",Married,,,,Le Havre,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.
+BG-194,"Strasbourg, Bas-Rhin",Bas-Rhin,Strasbourg,Célibataire,Single,Mail,,3e,Paris,"Division du Muséum, 4e arr.",,"Couvreur (Noël François), commissaire de police",Complete,2 pp.

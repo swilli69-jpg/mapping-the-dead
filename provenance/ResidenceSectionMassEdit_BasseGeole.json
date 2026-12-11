@@ -1,0 +1,888 @@
+[
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Residence – division / section",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Bon Conseil",
+          "[Bon Conseil?]"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Bon Conseil"
+      },
+      {
+        "from": [
+          "Panthéon français",
+          "Panthéon Français"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Panthéon français"
+      },
+      {
+        "from": [
+          "Unité",
+          "Unité [?]"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Unité"
+      }
+    ],
+    "description": "Mass edit cells in column Residence – division / section"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Residence – division / section",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Bon Conseil",
+          "Bon-Conseil"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Bon Conseil"
+      },
+      {
+        "from": [
+          "Gardes Françaises",
+          "Gardes-Françaises"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Gardes Françaises"
+      },
+      {
+        "from": [
+          "Le Pelletier",
+          "Lepelletier"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Le Pelletier"
+      }
+    ],
+    "description": "Mass edit cells in column Residence – division / section"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Residence – division / section",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Panthéon français"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Panthéon"
+      }
+    ],
+    "description": "Mass edit cells in column Residence – division / section"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Residence – division / section",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Thuilleries"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Tuileries"
+      }
+    ],
+    "description": "Mass edit cells in column Residence – division / section"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Residence – division / section",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Muséum ('de cette division')"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Muséum"
+      }
+    ],
+    "description": "Mass edit cells in column Residence – division / section"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Residence – division / section",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Nord"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Faubourg du Nord"
+      }
+    ],
+    "description": "Mass edit cells in column Residence – division / section"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "Residence – division / section",
+          "expression": "value",
+          "columnName": "Residence – division / section",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "Faubourg du Nord",
+                "l": "Faubourg du Nord"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "baseColumnName": "Residence – division / section",
+    "expression": "grel:if(coalesce(value,\"\").contains(\"?\"), \"Y\", \"\")",
+    "onError": "set-to-blank",
+    "newColumnName": "Residence division uncertain?",
+    "columnInsertIndex": 16,
+    "description": "Create column Residence division uncertain? at index 16 based on column Residence – division / section using expression grel:if(coalesce(value,\"\").contains(\"?\"), \"Y\", \"\")"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "Residence – division / section",
+          "expression": "value",
+          "columnName": "Residence – division / section",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "Faubourg du Nord",
+                "l": "Faubourg du Nord"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Residence – division / section",
+    "expression": "grel:value.replace(/ ?\\[\\?\\]/, \"\").replace(/^\\[(.*)\\?\\]$/, \"$1\").trim()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column Residence – division / section using expression grel:value.replace(/ ?\\[\\?\\]/, \"\").replace(/^\\[(.*)\\?\\]$/, \"$1\").trim()"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Residence – arrondissement / mairie",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "8e [as written]"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "8e"
+      }
+    ],
+    "description": "Mass edit cells in column Residence – arrondissement / mairie"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Residence – arrondissement / mairie",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "4e [as written]"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "4e"
+      }
+    ],
+    "description": "Mass edit cells in column Residence – arrondissement / mairie"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Residence – arrondissement / mairie",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "10e"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "10e arr."
+      }
+    ],
+    "description": "Mass edit cells in column Residence – arrondissement / mairie"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Residence – arrondissement / mairie",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "1er"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "1er arr."
+      }
+    ],
+    "description": "Mass edit cells in column Residence – arrondissement / mairie"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Residence – arrondissement / mairie",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "1er arr. municipal"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "1er arr."
+      }
+    ],
+    "description": "Mass edit cells in column Residence – arrondissement / mairie"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Residence – arrondissement / mairie",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "2e"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "2e arr."
+      }
+    ],
+    "description": "Mass edit cells in column Residence – arrondissement / mairie"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Residence – arrondissement / mairie",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "2e arr. municipal"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "2e arr."
+      }
+    ],
+    "description": "Mass edit cells in column Residence – arrondissement / mairie"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Residence – arrondissement / mairie",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "4e"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "4e arr."
+      }
+    ],
+    "description": "Mass edit cells in column Residence – arrondissement / mairie"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Residence – arrondissement / mairie",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "11e"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "11e arr."
+      }
+    ],
+    "description": "Mass edit cells in column Residence – arrondissement / mairie"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Residence – arrondissement / mairie",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "12e"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "12e arr."
+      }
+    ],
+    "description": "Mass edit cells in column Residence – arrondissement / mairie"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Residence – arrondissement / mairie",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "3e"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "3e arr."
+      }
+    ],
+    "description": "Mass edit cells in column Residence – arrondissement / mairie"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Residence – arrondissement / mairie",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "5e"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "5e arr."
+      }
+    ],
+    "description": "Mass edit cells in column Residence – arrondissement / mairie"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Residence – arrondissement / mairie",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "6e"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "6e arr."
+      }
+    ],
+    "description": "Mass edit cells in column Residence – arrondissement / mairie"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Residence – arrondissement / mairie",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "7e"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "7e arr."
+      }
+    ],
+    "description": "Mass edit cells in column Residence – arrondissement / mairie"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Residence – arrondissement / mairie",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "8e"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "8e arr."
+      }
+    ],
+    "description": "Mass edit cells in column Residence – arrondissement / mairie"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Residence – arrondissement / mairie",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "9e"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "9e arr."
+      }
+    ],
+    "description": "Mass edit cells in column Residence – arrondissement / mairie"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "Residence – arrondissement / mairie",
+          "expression": "value",
+          "columnName": "Residence – arrondissement / mairie",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "8e arr.",
+                "l": "8e arr."
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Residence – arrondissement / mairie",
+    "expression": "grel:value.replace(/^Mairie du /, \"\").replace(/ arr\\.( municipal)?$/, \"\").replace(/ \\[as written\\]$/, \"\")",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column Residence – arrondissement / mairie using expression grel:value.replace(/^Mairie du /, \"\").replace(/ arr\\.( municipal)?$/, \"\").replace(/ \\[as written\\]$/, \"\")"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "Residence – arrondissement / mairie",
+          "expression": "value",
+          "columnName": "Residence – arrondissement / mairie",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": "10e arr.",
+                "l": "10e arr."
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Residence – arrondissement / mairie",
+    "expression": "grel:value.replace(/^Mairie du /, \"\").replace(/ arr\\.( municipal)?$/, \"\").replace(/ \\[as written\\]$/, \"\")",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column Residence – arrondissement / mairie using expression grel:value.replace(/^Mairie du /, \"\").replace(/ arr\\.( municipal)?$/, \"\").replace(/ \\[as written\\]$/, \"\")"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Residence – arrondissement / mairie",
+    "expression": "grel:value.replace(/^Mairie du /, \"\").replace(/ arr\\.( municipal)?$/, \"\").replace(/ \\[as written\\]$/, \"\")",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column Residence – arrondissement / mairie using expression grel:value.replace(/^Mairie du /, \"\").replace(/ arr\\.( municipal)?$/, \"\").replace(/ \\[as written\\]$/, \"\")"
+  },
+  {
+    "op": "core/column-split",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Issuing commissaire / division",
+    "guessCellType": true,
+    "removeOriginalColumn": true,
+    "mode": "separator",
+    "separator": ";",
+    "regex": false,
+    "maxColumns": 2,
+    "description": "Split column Issuing commissaire / division by separator"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "Issuing commissaire / division 1",
+    "newColumnName": "Issuing commissaire / division",
+    "description": "Rename column Issuing commissaire / division 1 to Issuing commissaire / division"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "Issuing commissaire / division 2",
+    "newColumnName": "Deposit ordered by",
+    "description": "Rename column Issuing commissaire / division 2 to Deposit ordered by"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Issuing commissaire / division",
+    "expression": "grel:value.replace(\"Mairie du \", \"\").replace(\" arr. municipal\", \" arr.\")",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column Issuing commissaire / division using expression grel:value.replace(\"Mairie du \", \"\").replace(\" arr. municipal\", \" arr.\")"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Signatory",
+    "expression": "grel:if(value.startsWith(\"Couvreur (Noël François)\"), \"Couvreur (Noël François), commissaire de police\", value)",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column Signatory using expression grel:if(value.startsWith(\"Couvreur (Noël François)\"), \"Couvreur (Noël François), commissaire de police\", value)"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Native of (origin)",
+    "expression": "grel:value.replace(/^(.+?) \\(([^()]+)\\)$/, \"$1, $2\")",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column Native of (origin) using expression grel:value.replace(/^(.+?) \\(([^()]+)\\)$/, \"$1, $2\")"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Native of (origin)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Odense, Danemark, Royaume"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Odense, Denmark"
+      }
+    ],
+    "description": "Mass edit cells in column Native of (origin)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Native of (origin)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Fribourg, Helvetia / Switzerland"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Fribourg, Switzerland"
+      }
+    ],
+    "description": "Mass edit cells in column Native of (origin)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Native of (origin)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Basse [?], Électorat d'Hanovre, Hanover"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Basse [?], Hanover"
+      }
+    ],
+    "description": "Mass edit cells in column Native of (origin)"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Native of (origin)",
+    "expression": "grel:if(value == \"Paris\", \"Paris, Seine\", value)",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column Native of (origin) using expression grel:if(value == \"Paris\", \"Paris, Seine\", value)"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "Native of (origin)",
+    "expression": "grel:coalesce(value,\"\").split(\",\")[0].trim()",
+    "onError": "set-to-blank",
+    "newColumnName": "Origin - place",
+    "columnInsertIndex": 9,
+    "description": "Create column Origin - place at index 9 based on column Native of (origin) using expression grel:coalesce(value,\"\").split(\",\")[0].trim()"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "Native of (origin)",
+    "expression": "grel:if(coalesce(value,\"\").contains(\",\"), value.split(\",\")[-1].trim(), \"\")",
+    "onError": "set-to-blank",
+    "newColumnName": "Origin - department",
+    "columnInsertIndex": 9,
+    "description": "Create column Origin - department at index 9 based on column Native of (origin) using expression grel:if(coalesce(value,\"\").contains(\",\"), value.split(\",\")[-1].trim(), \"\")"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "Marital status",
+    "newColumnName": "Marital status (as recorded)",
+    "description": "Rename column Marital status to Marital status (as recorded)"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "Marital status (as recorded)",
+    "expression": "grel:with(coalesce(value,\"\").toLowercase(), v,\n  if(isBlank(v), \"\",\n  if(or(v == \"not stated\", v == \"sans enfants\"), \"Not stated\",\n  if(v.contains(\"separated\"), \"Separated\",\n  if(v.contains(\"divorc\"), \"Divorced\",\n  if(or(v.contains(\"non mari\"), v.contains(\"unmarried\"), v.contains(\"célibataire\"), v.contains(\"fille m\"), v.contains(\"fils mineur\"), v.contains(\"demoiselle\")), \"Single\",\n  if(or(v.contains(\"mari\"), v.contains(\"married\")), \"Married\",\n  if(or(v.contains(\"veu\"), v.contains(\"widow\")), \"Widowed\",\n  \"CHECK\")))))))\n)",
+    "onError": "set-to-blank",
+    "newColumnName": "Marital status (normalized)",
+    "columnInsertIndex": 15,
+    "description": "Create column Marital status (normalized) at index 15 based on column Marital status (as recorded) using expression grel:with(coalesce(value,\"\").toLowercase(), v,\n  if(isBlank(v), \"\",\n  if(or(v == \"not stated\", v == \"sans enfants\"), \"Not stated\",\n  if(v.contains(\"separated\"), \"Separated\",\n  if(v.contains(\"divorc\"), \"Divorced\",\n  if(or(v.contains(\"non mari\"), v.contains(\"unmarried\"), v.contains(\"célibataire\"), v.contains(\"fille m\"), v.contains(\"fils mineur\"), v.contains(\"demoiselle\")), \"Single\",\n  if(or(v.contains(\"mari\"), v.contains(\"married\")), \"Married\",\n  if(or(v.contains(\"veu\"), v.contains(\"widow\")), \"Widowed\",\n  \"CHECK\")))))))\n)"
+  },
+  {
+    "op": "core/column-addition",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "Completeness",
+    "expression": "grel:value.match(/\\w+ \\((.*)\\)/)[0]",
+    "onError": "set-to-blank",
+    "newColumnName": "Completeness detail",
+    "columnInsertIndex": 60,
+    "description": "Create column Completeness detail at index 60 based on column Completeness using expression grel:value.match(/\\w+ \\((.*)\\)/)[0]"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Completeness",
+    "expression": "grel:value.split(\" (\")[0]",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column Completeness using expression grel:value.split(\" (\")[0]"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Residence – commune",
+    "expression": "grel:value.replace(/ \\((près Paris|canton de [^)]+)\\)$/, \"\")",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column Residence – commune using expression grel:value.replace(/ \\((près Paris|canton de [^)]+)\\)$/, \"\")"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Residence – commune",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Mont-l'Évêque (Oise)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Mont-l'Évêque"
+      }
+    ],
+    "description": "Mass edit cells in column Residence – commune"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Residence – commune",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Paris (lodging); domicile Saint-Germain-Lespinasse [?], Loire"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Paris "
+      }
+    ],
+    "description": "Mass edit cells in column Residence – commune"
+  }
+]

@@ -1,0 +1,684 @@
+[
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Clerk / employee",
+          "Employee (clerk?)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Clerk / employee"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Day labourer",
+          "Day laborer"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Day labourer"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Day labourer"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Day laborer"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Living on his income (rentier)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Person of independent means (rentier)"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Café waiter (garçon limonadier)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Café waiter"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Invalided soldier (pensioner of the Invalides)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Invalid soldier (pensioner of the Invalides)"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Grocer's assistant (not in a shop)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Grocer's assistant"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Day laborer working at the bath"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Bathhouse worker"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Carter employed by Citizen Leclerc, rue de Clichy"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Carter"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Clerk to a merchant in Rouen"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Clerk"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Farmer (cultivateur)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Farmer"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Former clerk (ex-employé)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Former clerk"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Fruiterer and dairyman"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Fruiterer"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Fruit seller"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Fruiterer"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Hat merchant"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Hatter (merchant)"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Merchant's clerk"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Clerk"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Clerk / employee"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Clerk"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "None listed - divorced"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "None stated"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Not stated"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "None stated"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "None stated (minor, lodged with a saddler)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "None stated (child)"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "None stated (child)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "None (child)"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Not stated (lodged with an upholsterer)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "None stated"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Not stated (son of a locksmith)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "None stated"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Porter / casual labourer (gagne-denier)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Porter / day laborer"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Porter / day labourer (gagne-centimes)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Porter / day laborer"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Seller of fresh fish and fruit"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Fish seller"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Trusted maid (fille de confiance)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Trusted maid"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Trusted maid / servant"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Trusted maid"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Trusted servant (femme de confiance) of a property owner"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Trusted maid"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Trusted servant (homme de confiance) of a coppersmith"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Trusted servant (homme de confiance)"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Trusted servant (homme de confiance) of an innkeeper"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Trusted servant (homme de confiance)"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Trusted servant at a lodging house"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Trusted servant"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Worked at a floating flour mill"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Flour mill boat worker"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Occupation (English)",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "None stated"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Not stated"
+      }
+    ],
+    "description": "Mass edit cells in column Occupation (English)"
+  }
+]

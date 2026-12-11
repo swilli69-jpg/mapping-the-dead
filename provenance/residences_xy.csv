@@ -1,0 +1,22 @@
+X,Y,fid,record_id,street,confidence,notes
+2.3410712066853,48.8592994578426,1,BG-002,rue des Prêtres-Saint-Germain-l'Auxerrois n. 5,Street-level,
+2.34183642638883,48.8609740611793,2,BG-041,rue Bailleul,Street-level,
+2.278470306193,48.857832173081,3,BG-177,rue de Passy,Street-level,
+2.35485554402606,48.852440950597,4,BG-178,rue de la Femme sans Tete,Street-level,
+2.35241386963892,48.8630584940145,5,BG-179,"rue Saint Martin, pres celle aux Ours",Street-level,Placed at intersection of streets
+2.3349734296458,48.8666288724028,6,BG-180,rue Therese,Street-level,
+2.33479177385548,48.8567327671677,7,BG-182,rue des Petits-Augustins,Street-level,
+2.33396559969837,48.8680221868229,8,BG-184,rue Gaillon,Street-level,
+2.30523211665874,48.8592934615991,9,BG-185,rue Saint Dominique au Gros-Caillou,Street-level,
+2.33682645695272,48.85533258308,10,BG-187,rue de Seine,Street-level,
+2.33331523294818,48.852649644482,11,BG-188,rue du Four,Street-level,
+2.34330551443523,48.8532505384261,12,BG-189,rue Saint-André-des-Arts,Street-level,
+2.341129,48.861552,13,BG-190,rue Saint Honore,Street-level,
+2.34243413382275,48.8697127776959,14,BG-191,rue Montmartre,Street-level,
+2.3289942578601,48.8671024734757,15,BG-192,place Vendome,Area / landmark,
+2.34618979706498,48.8482657338778,16,BG-005,rue Chartriere,Street-level,"Midpoint of rue Chartière; Panthéon section given in the address."
+2.34133950706414,48.8671200712085,17,BG-008,rue Notre-Dame-des-Victoires,Street-level,"Revolutionary name of rue Notre-Dame-des-Victoires; no division, midpoint."
+2.3483525964191,48.8577218265388,18,BG-181,rue Saint Jacques la Boucherie,Street-level,"Street demolished for rue de Rivoli; placed at the Arcis (east) end, by the Saint-Jacques church."
+2.36192261661138,48.8622919088413,19,BG-186,rue Charlot,Street-level,"Temple section: northern part, between rue de Bretagne and the boulevard."
+2.34394723979315,48.867331345943,20,BG-194,rue Montmartre,Street-level,Mail section: middle section leading to rue du Mail
+2.32828306399845,48.8551096488616,21,BG-183,rue Saint Dominique,Street-level,"No division; midpoint of the faubourg Saint-Germain stretch of rue Saint-Dominique, near the Hotel de Roquelaure (this stretch is now under the boulevard Saint Germain)."
